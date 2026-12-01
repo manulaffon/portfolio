@@ -8,6 +8,7 @@
   --border: rgba(0, 0, 0, 0.08);
   --border-strong: rgba(0, 0, 0, 0.14);
   --accent: #1a1a1a;
+  --highlight: #85CED1; /* PANTONE 14-4812 TCX Aqua Splash — text-link hover highlight */
   --radius: 2px;
   --font: 'Inter', system-ui, -apple-system, sans-serif;
   --font-display: 'Manrope', var(--font);
@@ -111,7 +112,33 @@ button {
   transition: color var(--transition);
 }
 
-.nav-link:hover {
+/* ===== Hover highlight (Aqua Splash) =====
+   A marker-style block that wipes in left → right behind the words. */
+.nav-link,
+.contact-links a,
+.contact-email,
+.back-link {
+  background-image: linear-gradient(var(--highlight), var(--highlight));
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 0% 100%;
+  padding: 0.05em 0.3em;
+  margin: -0.05em -0.3em;
+  border-radius: var(--radius);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-size var(--transition), color var(--transition);
+}
+
+.nav-link:hover,
+.nav-link:focus-visible,
+.contact-links a:hover,
+.contact-links a:focus-visible,
+.contact-email:hover,
+.contact-email:focus-visible,
+.back-link:hover,
+.back-link:focus-visible {
+  background-size: 100% 100%;
   color: var(--text);
 }
 
@@ -380,12 +407,7 @@ button {
   letter-spacing: -0.02em;
   border-bottom: 1.5px solid var(--text);
   padding-bottom: 2px;
-  transition: opacity var(--transition);
   margin-bottom: 2.25rem;
-}
-
-.contact-email:hover {
-  opacity: 0.55;
 }
 
 .contact-links {
@@ -396,11 +418,6 @@ button {
 .contact-links a {
   font-size: 0.95rem;
   color: var(--text-secondary);
-  transition: color var(--transition);
-}
-
-.contact-links a:hover {
-  color: var(--text);
 }
 
 /* ===== Footer ===== */
@@ -588,11 +605,6 @@ button {
   font-size: 0.9rem;
   color: var(--text-secondary);
   margin-bottom: 2.5rem;
-  transition: color var(--transition);
-}
-
-.back-link:hover {
-  color: var(--text);
 }
 
 .back-link svg {
@@ -637,6 +649,10 @@ button {
 
   .nav.open {
     right: 0;
+  }
+
+  .nav .nav-link {
+    align-self: flex-start;
   }
 
   .menu-btn {
