@@ -112,9 +112,19 @@ button {
   transition: color var(--transition);
 }
 
+/* ===== Static highlight — logo name and hero tagline ===== */
+.logo,
+.hero-tagline .highlight {
+  background-color: var(--highlight);
+  padding: 0.05em 0.3em;
+  margin: 0 -0.3em;
+  border-radius: var(--radius);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 /* ===== Hover highlight (Aqua Splash) =====
    A marker-style block that rises bottom → top behind the words. */
-.logo,
 .nav-link,
 .contact-links a,
 .contact-email,
@@ -131,8 +141,6 @@ button {
   transition: background-size var(--transition), color var(--transition);
 }
 
-.logo:hover,
-.logo:focus-visible,
 .nav-link:hover,
 .nav-link:focus-visible,
 .contact-links a:hover,

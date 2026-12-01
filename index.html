@@ -11,7 +11,7 @@ layout: default
       </h1>
 {%- if home.hero_tagline and home.hero_tagline != '' %}
       <p class="hero-tagline">
-        {{ home.hero_tagline | strip | escape | newline_to_br }}
+        <span class="highlight">{{ home.hero_tagline | strip | escape | newline_to_br }}</span>
       </p>
 {%- endif %}
       <p class="hero-subtitle">
