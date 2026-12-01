@@ -112,9 +112,8 @@ button {
   transition: color var(--transition);
 }
 
-/* ===== Static highlight — logo name and hero tagline ===== */
-.logo,
-.hero-tagline .highlight {
+/* ===== Static highlight — logo name ===== */
+.logo {
   background-color: var(--highlight);
   padding: 0.05em 0.3em;
   margin: 0 -0.3em;
