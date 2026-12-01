@@ -1,17 +1,26 @@
 name: Emmanuel de Mazières
+size_logo: 18
+heading_font: Manrope
+heading_weight: 600
 title: Emmanuel de Mazières — Industrial Designer
 description: Emmanuel de Mazieres is an industrial designer who treats form, material and texture as a language, designing products that show what they do and how they belong where they live.
 hero_title: Iconic Design
+size_hero_title: 80
 hero_tagline: Design is the language of objects.
+size_hero_tagline: 33
 hero_subtitle: Industrial designer shaping products whose form, materials and textures say what they do — and how they belong in the places people live.
+size_intro: 20
 about_label: About
 about_heading: Objects that explain themselves
+size_section_heading: 38
 about_text: |-
   We read objects long before we use them. A soft edge invites the hand, warm wood says home, a knit surface says calm. Form, shape, material and texture make up a vocabulary we all share, and the most iconic products speak it so naturally that they become part of everyday culture.
 
   That vocabulary is what Emmanuel de Mazieres works in. Each project starts with what the product needs to communicate: what it does, how it wants to be touched, and how it should sit in its surroundings. From there, every proportion, surface and material is chosen to say exactly that, clearly and without noise.
 
   He has spent more than a decade doing this for consumer electronics, wearables and everyday objects, including work at IDEO, fuseproject and other leading studios, and most recently Amazon’s Echo Time and Alexa Photo Frame.
+size_body: 17
+body_font: Inter
 about_details:
   - label: Based in
     value: San Francisco Bay Area
@@ -27,16 +36,7 @@ contact_links:
   - label: LinkedIn
     url: https://www.linkedin.com/in/laffon/
 
-style:
-  heading_font: Manrope
-  body_font: Inter
-  heading_weight: 600
-  size_logo: 18
-  size_hero_title: 80
-  size_hero_tagline: 33
-  size_intro: 20
+project_text_sizes:
   size_tile_title: 44
-  size_section_heading: 38
   size_project_title: 68
   size_project_heading: 24
-  size_body: 17
