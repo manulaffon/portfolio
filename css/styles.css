@@ -8,7 +8,7 @@
   --border: rgba(0, 0, 0, 0.08);
   --border-strong: rgba(0, 0, 0, 0.14);
   --accent: #1a1a1a;
-  --highlight: #85CED1; /* PANTONE 14-4812 TCX Aqua Splash — text-link hover highlight */
+  --highlight: #7fc6cb; /* Aqua Splash (adjusted) — text-link hover highlight, also the favicon dot */
   --radius: 2px;
   --font: 'Inter', system-ui, -apple-system, sans-serif;
   --font-display: 'Manrope', var(--font);
