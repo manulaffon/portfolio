@@ -114,6 +114,7 @@ button {
 
 /* ===== Hover highlight (Aqua Splash) =====
    A marker-style block that rises bottom → top behind the words. */
+.logo,
 .nav-link,
 .contact-links a,
 .contact-email,
@@ -130,6 +131,8 @@ button {
   transition: background-size var(--transition), color var(--transition);
 }
 
+.logo:hover,
+.logo:focus-visible,
 .nav-link:hover,
 .nav-link:focus-visible,
 .contact-links a:hover,
