@@ -113,15 +113,15 @@ button {
 }
 
 /* ===== Hover highlight (Aqua Splash) =====
-   A marker-style block that wipes in left → right behind the words. */
+   A marker-style block that rises bottom → top behind the words. */
 .nav-link,
 .contact-links a,
 .contact-email,
 .back-link {
   background-image: linear-gradient(var(--highlight), var(--highlight));
   background-repeat: no-repeat;
-  background-position: left center;
-  background-size: 0% 100%;
+  background-position: left bottom;
+  background-size: 100% 0%;
   padding: 0.05em 0.3em;
   margin: -0.05em -0.3em;
   border-radius: var(--radius);
