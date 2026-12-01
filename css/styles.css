@@ -8,7 +8,7 @@
   --border: rgba(0, 0, 0, 0.08);
   --border-strong: rgba(0, 0, 0, 0.14);
   --accent: #1a1a1a;
-  --highlight: #79cad0; /* Aqua — text-link hover highlight, also the favicon dot */
+  --highlight: #71cfd7; /* Aqua — text-link hover highlight, also the favicon dot */
   --radius: 2px;
   --font: 'Inter', system-ui, -apple-system, sans-serif;
   --font-display: 'Manrope', var(--font);
