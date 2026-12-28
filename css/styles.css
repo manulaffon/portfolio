@@ -1,6 +1,6 @@
 /* ===== Variables ===== */
 :root {
-  --bg: #f8f5ee; /* Page color. Safari tints its toolbar to match; keep the theme-color tags in sync */
+  --bg: #e1f4f5; /* Page color. Safari tints its toolbar to match; keep the theme-color tags in sync */
   --bg-elevated: color-mix(in srgb, var(--bg) 96%, #1a1a1a); /* About section, one step darker than the page */
   --text: #1a1a1a;
   --text-secondary: #5c5c5c;
