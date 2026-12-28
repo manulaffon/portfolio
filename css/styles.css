@@ -1,7 +1,7 @@
 /* ===== Variables ===== */
 :root {
-  --bg: #ffffff;
-  --bg-elevated: #f7f6f3;
+  --bg: #f8f5ee; /* Page color. Safari tints its toolbar to match; keep the theme-color tags in sync */
+  --bg-elevated: color-mix(in srgb, var(--bg) 96%, #1a1a1a); /* About section, one step darker than the page */
   --text: #1a1a1a;
   --text-secondary: #5c5c5c;
   --text-muted: #8a8a8a;
@@ -35,6 +35,7 @@
 }
 
 html {
+  background-color: var(--bg);
   scroll-behavior: smooth;
   font-size: 16px;
 }
@@ -81,7 +82,7 @@ button {
 }
 
 .header.scrolled {
-  background: rgba(255, 255, 255, 0.92);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom-color: var(--border);
